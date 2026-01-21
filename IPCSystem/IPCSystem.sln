@@ -1,0 +1,21 @@
+Microsoft Visual Studio Solution File, Format Version 7.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IPCSystem", "IPCSystem.csproj", "{249A1363-1E1C-47F8-8C08-253D5D38992B}"
+EndProject
+Global
+	GlobalSection(SolutionConfiguration) = preSolution
+		ConfigName.0 = Debug
+		ConfigName.1 = Release
+	EndGlobalSection
+	GlobalSection(ProjectDependencies) = postSolution
+	EndGlobalSection
+	GlobalSection(ProjectConfiguration) = postSolution
+		{249A1363-1E1C-47F8-8C08-253D5D38992B}.Debug.ActiveCfg = Debug|.NET
+		{249A1363-1E1C-47F8-8C08-253D5D38992B}.Debug.Build.0 = Debug|.NET
+		{249A1363-1E1C-47F8-8C08-253D5D38992B}.Release.ActiveCfg = Release|.NET
+		{249A1363-1E1C-47F8-8C08-253D5D38992B}.Release.Build.0 = Release|.NET
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal
